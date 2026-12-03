@@ -49,6 +49,7 @@ function cors() {
 
 
 function _log() {
+    return;
     $args = [];
     $payload = [];
     foreach(func_get_args() as $arg) {
